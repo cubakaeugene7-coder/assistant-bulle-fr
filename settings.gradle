@@ -13,4 +13,4 @@ dependencyResolutionManagement {
     }
 }
 rootProject.name = "AssistantBulle"
-include ':application'
+include ':app'
